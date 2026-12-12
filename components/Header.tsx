@@ -59,7 +59,7 @@ export default function Header() {
 
         {/* CTA — outlined pill */}
         <a
-          href="/dashboard"
+          href="/app"
           className="btn-pill group inline-flex h-10 items-center gap-2 rounded-full px-5 text-[13px] font-medium"
           data-cursor
         >

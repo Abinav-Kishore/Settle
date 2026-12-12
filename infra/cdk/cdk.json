@@ -1,0 +1,6 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/settle.ts",
+  "context": {
+    "env": "dev"
+  }
+}

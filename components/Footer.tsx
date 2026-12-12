@@ -65,7 +65,7 @@ export default function Footer() {
               decides what is permitted.
             </p>
             <a
-              href="/dashboard"
+              href="/app"
               className="btn-pill mt-5 inline-flex h-9 items-center gap-2 rounded-full px-4 text-[12.5px] font-medium"
             >
               Open the dashboard →
@@ -97,7 +97,7 @@ export default function Footer() {
           <span>© {new Date().getFullYear()} SETTLE — Built for Bharat Builds Tour · First Commit 2026</span>
           <span className="flex items-center gap-4">
             <span className="font-mono">WeMakeDevs × AWS Builder Center</span>
-            <a href="/dashboard" className="nav-link text-fog transition-colors hover:text-white">
+            <a href="/app" className="nav-link text-fog transition-colors hover:text-white">
               Open dashboard
             </a>
           </span>

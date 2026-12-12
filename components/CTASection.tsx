@@ -94,7 +94,7 @@ export default function CTASection() {
         <div className="mt-10 flex justify-center">
           <a
             ref={btnRef}
-            href="/dashboard"
+            href="/app"
             data-cursor
             className="btn-primary group relative z-10 inline-flex h-13 items-center gap-2.5 rounded-full px-8 text-[14px] font-semibold text-white"
           >

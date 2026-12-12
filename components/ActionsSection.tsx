@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import SectionHead from "./SectionHead";
 import Reveal from "./Reveal";
-import { inr } from "./dashboard/data";
+import { inr } from "@/lib/utils";
 import { pulseOnce, revealUp, tilt3d } from "@/lib/motion";
 import { gsap, prefersReducedMotion, ScrollTrigger } from "@/lib/gsap";
 

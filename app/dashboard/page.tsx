@@ -1,12 +1,6 @@
-import type { Metadata } from "next";
-import DashboardView from "@/components/dashboard/DashboardView";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "SETTLE — Case Dashboard",
-  description:
-    "Reconstructed payment cases with their evidence trail, deterministic financial facts, policy evaluation and the permitted next action.",
-};
-
-export default function DashboardPage() {
-  return <DashboardView />;
+/** The old hardcoded demonstration is gone. Old links now open the real app. */
+export default function LegacyDashboardPage() {
+  redirect("/app");
 }

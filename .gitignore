@@ -1,3 +1,6 @@
+# local database and uploaded documents
+/.data/
+
 # dependencies
 /node_modules
 
@@ -19,6 +22,7 @@ yarn-error.log*
 
 # env files
 .env*
+!.env.example
 
 # typescript
 *.tsbuildinfo
